@@ -1,0 +1,50 @@
+# Build outputs
+bin/
+obj/
+
+# .NET tooling
+project.lock.json
+project.fragment.lock.json
+artifacts/
+TestResults/
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+**/packages/*
+*.nuget.props
+*.nuget.targets
+
+# IDEs
+.vs/
+.idea/
+.vscode/
+*.sln.iml
+*.csproj.user
+*.DotSettings.user
+*_i.c
+*_p.c
+
+# ReSharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings
+
+# Rider
+riderModule.iml
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+.idea/**/contentModel.xml
+.idea/**/modules.xml
+.idea/**/gradle.xml
+.idea/**/libraries
+
+# OS
+.DS_Store
+Thumbs.db
