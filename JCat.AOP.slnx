@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/JCat.AOP.Abstractions/JCat.AOP.Abstractions.csproj" />
+    <Project Path="src/JCat.AOP.Cecil/JCat.AOP.Cecil.csproj" />
+    <Project Path="src/JCat.AOP.SRM/JCat.AOP.SRM.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/JCat.AOP.TestFixtures/JCat.AOP.TestFixtures.csproj" />
+    <Project Path="tests/JCat.AOP.Tests/JCat.AOP.Tests.csproj" />
+  </Folder>
+</Solution>
