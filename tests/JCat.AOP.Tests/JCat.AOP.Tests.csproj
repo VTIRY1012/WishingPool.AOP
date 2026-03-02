@@ -22,7 +22,6 @@
 
   <ItemGroup>
     <ProjectReference Include="..\..\src\JCat.AOP.Abstractions\JCat.AOP.Abstractions.csproj" />
-    <ProjectReference Include="..\..\src\JCat.AOP.Cecil\JCat.AOP.Cecil.csproj" />
     <ProjectReference Include="..\..\src\JCat.AOP.SRM\JCat.AOP.SRM.csproj" />
     <ProjectReference Include="..\JCat.AOP.TestFixtures\JCat.AOP.TestFixtures.csproj" />
   </ItemGroup>

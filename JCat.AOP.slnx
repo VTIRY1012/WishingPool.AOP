@@ -1,7 +1,6 @@
 <Solution>
   <Folder Name="/src/">
     <Project Path="src/JCat.AOP.Abstractions/JCat.AOP.Abstractions.csproj" />
-    <Project Path="src/JCat.AOP.Cecil/JCat.AOP.Cecil.csproj" />
     <Project Path="src/JCat.AOP.SRM/JCat.AOP.SRM.csproj" />
   </Folder>
   <Folder Name="/tests/">
